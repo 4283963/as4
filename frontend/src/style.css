@@ -1,0 +1,185 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #app {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background-color: #f5f7fa;
+}
+
+.page-container {
+  padding: 24px;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.page-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #303133;
+  margin: 0;
+}
+
+.card-wrapper {
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.1);
+}
+
+.table-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.status-tag {
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.status-active {
+  background-color: #e1f3d8;
+  color: #67c23a;
+}
+
+.status-inactive {
+  background-color: #f4f4f5;
+  color: #909399;
+}
+
+.status-migrating {
+  background-color: #ecf5ff;
+  color: #409eff;
+}
+
+.status-migrated {
+  background-color: #f0f9eb;
+  color: #67c23a;
+}
+
+.migration-pending {
+  background-color: #fdf6ec;
+  color: #e6a23c;
+}
+
+.migration-in_progress {
+  background-color: #ecf5ff;
+  color: #409eff;
+}
+
+.migration-completed {
+  background-color: #f0f9eb;
+  color: #67c23a;
+}
+
+.migration-failed {
+  background-color: #fef0f0;
+  color: #f56c6c;
+}
+
+.progress-steps {
+  margin: 20px 0;
+}
+
+.step-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.step-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 12px;
+  font-size: 12px;
+}
+
+.step-completed {
+  background-color: #67c23a;
+  color: #fff;
+}
+
+.step-current {
+  background-color: #409eff;
+  color: #fff;
+  animation: pulse 2s infinite;
+}
+
+.step-pending {
+  background-color: #dcdfe6;
+  color: #909399;
+}
+
+.step-text {
+  flex: 1;
+}
+
+.step-name {
+  font-weight: 500;
+  color: #303133;
+}
+
+.step-name-completed {
+  color: #67c23a;
+}
+
+.step-name-current {
+  color: #409eff;
+}
+
+.step-name-pending {
+  color: #909399;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+.migration-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.stat-card {
+  background: #f5f7fa;
+  border-radius: 8px;
+  padding: 16px;
+  text-align: center;
+}
+
+.stat-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: #303133;
+}
+
+.stat-label {
+  font-size: 14px;
+  color: #909399;
+  margin-top: 4px;
+}
